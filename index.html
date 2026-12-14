@@ -45,7 +45,6 @@
       transition: 0.4s ease;
     }
 
-    /* Brilho sutil no topo */
     .container::before {
       content: '';
       position: absolute;
@@ -57,7 +56,7 @@
       pointer-events: none;
     }
 
-    /* ===== FOTO DE PERFIL COM MOLDUURA GIRATÓRIA ===== */
+    /* ===== FOTO DE PERFIL ===== */
     .profile-wrapper {
       position: relative;
       width: 148px;
@@ -65,7 +64,6 @@
       margin: 0 auto 0;
     }
 
-    /* Anel dourado que gira */
     .profile-ring {
       position: absolute;
       inset: -5px;
@@ -104,7 +102,6 @@
       transform: scale(1.04);
     }
 
-    /* Fallback com iniciais */
     .profile-placeholder {
       width: 100%;
       height: 100%;
@@ -119,7 +116,7 @@
       border-radius: 50%;
     }
 
-    /* ===== STATUS ONLINE (BOLINHA VERDE PISCANDO) ===== */
+    /* ===== STATUS ONLINE ===== */
     .online-status {
       display: flex;
       align-items: center;
@@ -160,7 +157,7 @@
       text-shadow: 0 0 30px rgba(34, 197, 94, 0.15);
     }
 
-    /* ===== NOME + SELO VERIFICADO ANIMADO ===== */
+    /* ===== NOME ===== */
     .name-container {
       display: flex;
       align-items: center;
@@ -204,7 +201,7 @@
       filter: drop-shadow(0 0 6px rgba(255,255,255,0.2));
     }
 
-    /* ===== SUBTÍTULO CENTRALIZADO ===== */
+    /* ===== SUBTÍTULO ===== */
     .subtitle {
       font-size: 17px;
       font-weight: 400;
@@ -232,7 +229,7 @@
       box-shadow: 0 0 20px rgba(212, 175, 55, 0.15);
     }
 
-    /* ===== BIO PERSUASIVA (COM GATILHOS) ===== */
+    /* ===== BIO ===== */
     .bio {
       color: #bfbfbf;
       font-size: 15.5px;
@@ -266,9 +263,8 @@
       margin-right: 6px;
     }
 
-    /* ===== BARRA DE URGÊNCIA / VAGAS ===== */
+    /* ===== BARRA DE URGÊNCIA ===== */
     .urgency-bar {
-      
       border-radius: 60px;
       padding: 10px 18px;
       margin: 45px 0 16px;
@@ -307,33 +303,33 @@
       font-weight: 800;
     }
 
-    /* ===== BOTÃO VIP - AZUL COM ÍCONE DO TELEGRAM ===== */
+    /* ===== BOTÃO VIP - TELEGRAM ===== */
     .btn-vip {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 100%;
-  padding: 20px 12px;
-  margin: 50px 0 20px;
-  background: linear-gradient(135deg, #1a8cff 0%, #0066cc 50%, #004d99 100%);
-  background-size: 200% 200%;
-  border: none;
-  border-radius: 60px;
-  color: #ffffff;
-  font-size: 15px;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 2px;
-  cursor: pointer;
-  box-shadow: 0 10px 40px rgba(26, 140, 255, 0.35);
-  transition: all 0.3s ease;
-  text-decoration: none;
-  border: 1px solid rgba(26, 140, 255, 0.25);
-  animation: pulseBtn 2.8s ease-in-out infinite;
-  position: relative;
-  overflow: hidden;
-  text-align: center;
-}
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      padding: 20px 12px;
+      margin: 50px 0 20px;
+      background: linear-gradient(135deg, #1a8cff 0%, #0066cc 50%, #004d99 100%);
+      background-size: 200% 200%;
+      border: none;
+      border-radius: 60px;
+      color: #ffffff;
+      font-size: 15px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      cursor: pointer;
+      box-shadow: 0 10px 40px rgba(26, 140, 255, 0.35);
+      transition: all 0.3s ease;
+      text-decoration: none;
+      border: 1px solid rgba(26, 140, 255, 0.25);
+      animation: pulseBtn 2.8s ease-in-out infinite;
+      position: relative;
+      overflow: hidden;
+      text-align: center;
+    }
 
     @keyframes pulseBtn {
       0% { box-shadow: 0 8px 30px rgba(26, 140, 255, 0.3); transform: scale(1); }
@@ -358,8 +354,69 @@
       filter: drop-shadow(0 0 8px rgba(255,255,255,0.15));
     }
 
-    /* Brilho no botão */
     .btn-vip::after {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: radial-gradient(circle at 30% 30%, rgba(255,255,255,0.1), transparent 60%);
+      pointer-events: none;
+    }
+
+    /* ===== BOTÃO VERDE - FANVUE ===== */
+    .btn-fanvue {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      padding: 20px 12px;
+      margin: 0 0 20px;
+      background: linear-gradient(135deg, #22c55e 0%, #16a34a 50%, #15803d 100%);
+      background-size: 200% 200%;
+      border: none;
+      border-radius: 60px;
+      color: #ffffff;
+      font-size: 15px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      cursor: pointer;
+      box-shadow: 0 10px 40px rgba(34, 197, 94, 0.35);
+      transition: all 0.3s ease;
+      text-decoration: none;
+      border: 1px solid rgba(34, 197, 94, 0.25);
+      animation: pulseBtnGreen 2.8s ease-in-out infinite;
+      position: relative;
+      overflow: hidden;
+      text-align: center;
+    }
+
+    @keyframes pulseBtnGreen {
+      0% { box-shadow: 0 8px 30px rgba(34, 197, 94, 0.3); transform: scale(1); }
+      50% { box-shadow: 0 15px 55px rgba(34, 197, 94, 0.55); transform: scale(1.02); }
+      100% { box-shadow: 0 8px 30px rgba(34, 197, 94, 0.3); transform: scale(1); }
+    }
+
+    .btn-fanvue:hover {
+      animation: none;
+      transform: scale(1.03);
+      box-shadow: 0 15px 60px rgba(34, 197, 94, 0.6);
+      background: linear-gradient(135deg, #4ade80, #22c55e, #16a34a);
+    }
+
+    .btn-fanvue:active {
+      transform: scale(0.96);
+    }
+
+    .btn-fanvue i {
+      font-size: 26px;
+      color: #ffffff;
+      filter: drop-shadow(0 0 8px rgba(255,255,255,0.15));
+    }
+
+    .btn-fanvue::after {
       content: '';
       position: absolute;
       top: -50%;
@@ -491,6 +548,72 @@
       font-size: 10px;
     }
 
+    /* ===== AUTO TRADUTOR - SELETOR DE IDIOMA ===== */
+    .lang-selector {
+      position: fixed;
+      top: 14px;
+      right: 14px;
+      z-index: 9999;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(18, 18, 20, 0.85);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(212, 175, 55, 0.25);
+      border-radius: 40px;
+      padding: 6px 12px 6px 10px;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.6);
+      transition: all 0.3s ease;
+      font-size: 13px;
+    }
+
+    .lang-selector:hover {
+      border-color: rgba(212, 175, 55, 0.5);
+      box-shadow: 0 10px 40px rgba(212, 175, 55, 0.15);
+    }
+
+    .lang-selector i {
+      color: #d4af37;
+      font-size: 16px;
+    }
+
+    .lang-selector select {
+      background: transparent;
+      border: none;
+      color: #e5e5e5;
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      outline: none;
+      padding: 4px 4px 4px 2px;
+      font-family: inherit;
+      max-width: 130px;
+    }
+
+    .lang-selector select option {
+      background: #1a1a1c;
+      color: #e5e5e5;
+    }
+
+    /* Oculta a barra padrão do Google Translate */
+    body > .skiptranslate {
+      display: none !important;
+    }
+
+    .goog-te-banner-frame {
+      display: none !important;
+    }
+
+    body {
+      top: 0 !important;
+    }
+
+    /* Ajuste para o widget não quebrar o layout */
+    #google_translate_element {
+      display: none;
+    }
+
     /* ===== RESPONSIVO ===== */
     @media (max-width: 450px) {
       .container {
@@ -508,12 +631,14 @@
         font-size: 15px;
         letter-spacing: 2px;
       }
-      .btn-vip {
+      .btn-vip,
+      .btn-fanvue {
         font-size: 18px;
         padding: 18px 10px;
         gap: 10px;
       }
-      .btn-vip i {
+      .btn-vip i,
+      .btn-fanvue i {
         font-size: 22px;
       }
       .link-item {
@@ -542,6 +667,16 @@
       .online-text {
         font-size: 15px;
       }
+      .lang-selector {
+        top: 8px;
+        right: 8px;
+        padding: 4px 10px 4px 8px;
+        font-size: 12px;
+      }
+      .lang-selector select {
+        font-size: 12px;
+        max-width: 100px;
+      }
     }
 
     @media (max-width: 380px) {
@@ -567,72 +702,281 @@
       }
     }
 
-    .btn-vip span {
-    flex: 1;
-    text-align: center;
-    margin-right: 40px; /* mesma largura aproximada do ícone */
-}
+    .btn-vip span,
+    .btn-fanvue span {
+      flex: 1;
+      text-align: center;
+      margin-right: 40px;
+    }
 
-.btn-vip i {
-    width: 26px;
-    font-size: 26px;
-    flex-shrink: 0;
-}
+    .btn-vip i,
+    .btn-fanvue i {
+      width: 26px;
+      font-size: 26px;
+      flex-shrink: 0;
+    }
   </style>
 </head>
 <body>
 
+<!-- ===== SELETOR DE IDIOMA (AUTO TRADUTOR) ===== -->
+<div class="lang-selector">
+  <i class="fas fa-globe"></i>
+  <select id="languageSelect" aria-label="Selecionar idioma">
+    <option value="pt">🇧🇷 Português</option>
+    <option value="en">🇺🇸 English</option>
+    <option value="es">🇪🇸 Español</option>
+    <option value="fr">🇫🇷 Français</option>
+    <option value="de">🇩🇪 Deutsch</option>
+    <option value="it">🇮🇹 Italiano</option>
+    <option value="ja">🇯🇵 日本語</option>
+    <option value="ko">🇰🇷 한국어</option>
+    <option value="zh-CN">🇨🇳 中文</option>
+    <option value="ru">🇷🇺 Русский</option>
+    <option value="ar">🇸🇦 العربية</option>
+    <option value="hi">🇮🇳 हिन्दी</option>
+    <option value="nl">🇳🇱 Nederlands</option>
+    <option value="pl">🇵🇱 Polski</option>
+    <option value="tr">🇹🇷 Türkçe</option>
+    <option value="sv">🇸🇪 Svenska</option>
+    <option value="da">🇩🇰 Dansk</option>
+    <option value="fi">🇫🇮 Suomi</option>
+    <option value="no">🇳🇴 Norsk</option>
+    <option value="cs">🇨🇿 Čeština</option>
+    <option value="ro">🇷🇴 Română</option>
+    <option value="hu">🇭🇺 Magyar</option>
+    <option value="el">🇬🇷 Ελληνικά</option>
+    <option value="he">🇮🇱 עברית</option>
+    <option value="th">🇹🇭 ไทย</option>
+    <option value="vi">🇻🇳 Tiếng Việt</option>
+    <option value="id">🇮🇩 Bahasa Indonesia</option>
+    <option value="ms">🇲🇾 Bahasa Melayu</option>
+    <option value="uk">🇺🇦 Українська</option>
+    <option value="bg">🇧🇬 Български</option>
+    <option value="hr">🇭🇷 Hrvatski</option>
+    <option value="sk">🇸🇰 Slovenčina</option>
+    <option value="sl">🇸🇮 Slovenščina</option>
+    <option value="sr">🇷🇸 Српски</option>
+    <option value="lt">🇱🇹 Lietuvių</option>
+    <option value="lv">🇱🇻 Latviešu</option>
+    <option value="et">🇪🇪 Eesti</option>
+    <option value="fa">🇮🇷 فارسی</option>
+    <option value="bn">🇧🇩 বাংলা</option>
+    <option value="ta">🇮🇳 தமிழ்</option>
+    <option value="te">🇮🇳 తెలుగు</option>
+    <option value="ur">🇵🇰 اردو</option>
+    <option value="sw">🇰🇪 Kiswahili</option>
+    <option value="af">🇿🇦 Afrikaans</option>
+    <option value="ca">🇪🇸 Català</option>
+    <option value="gl">🇪🇸 Galego</option>
+    <option value="eu">🇪🇸 Euskara</option>
+  </select>
+</div>
+
+<!-- Container oculto do Google Translate -->
+<div id="google_translate_element"></div>
+
 <div class="container">
 
-  <!-- ===== FOTO DE PERFIL COM MOLDURA GIRATÓRIA ===== -->
+  <!-- ===== FOTO DE PERFIL ===== -->
   <div class="profile-wrapper">
     <div class="profile-ring">
       <div class="profile-ring-inner">
-        <!-- SUBSTITUA O SRC PELA SUA FOTO -->
-        <img src="./img/mihpf.png" alt="Karina Martins" />
-        <!-- CASO QUEIRA USAR INICIAIS, DESCOMENTE ABAIXO E COMENTE A IMG ACIMA -->
-        <!-- <div class="profile-placeholder">KM</div> -->
+        <img src="./img/mihpf4.jpeg" alt="Mih Rodrigues" />
       </div>
     </div>
   </div>
 
-  <!-- ===== STATUS ONLINE (BOLINHA VERDE PISCANDO) ===== -->
+  <!-- ===== STATUS ONLINE ===== -->
   <div class="online-status">
     <span class="online-dot"></span>
-    <span class="online-text">Online</span>
+    <span class="online-text" data-translate>Online</span>
   </div>
 
-  <!-- ===== NOME + SELO VERIFICADO ANIMADO ===== -->
+  <!-- ===== NOME ===== -->
   <div class="name-container">
     <span class="name">Mih Rodrigues ❤️‍🔥</span>
   </div>
 
-  <!-- ===== SUBTÍTULO CENTRALIZADO ===== -->
+  <!-- ===== SUBTÍTULO ===== -->
   <div class="subtitle">
-    <span>Mineirinha</span> <span>•</span> <span>21 ANINHOS</span>
+    <span data-translate>Mineirinha</span> <span>•</span> <span data-translate>21 ANINHOS</span>
   </div>
 
   <div class="divider"></div>
 
-  <!-- ===== BARRA DE URGÊNCIA (VAGAS LIMITADAS) ===== -->
+  <!-- ===== BARRA DE URGÊNCIA ===== -->
   <div class="urgency-bar">
-    <span class="label"><i class="fas fa-clock"></i> Tepo médio de resposta:</span>
-    <span class="vagas">1 <span>minutos</span> </span>
+    <span class="label" data-translate><i class="fas fa-clock"></i> Tempo médio de resposta:</span>
+    <span class="vagas"><span data-translate>1</span> <span data-translate>minutos</span></span>
   </div>
 
-  <!-- ===== BOTÃO PRINCIPAL - AZUL COM ÍCONE DO TELEGRAM ===== -->
-  <a href="https://t.me/emillymartins_bot" class="btn-vip" target="_blank" rel="noopener">
+  <!-- ===== BOTÃO PRINCIPAL - TELEGRAM ===== -->
+  <a href="https://t.me/karinamartins_bot" class="btn-vip" target="_blank" rel="noopener">
     <i class="fab fa-telegram-plane"></i>
-    <span>TOQUE AQUI PARA ME CHAMAR</span>
-</a>
+    <span data-translate>TOQUE AQUI PARA ME CHAMAR</span>
+  </a>
 
-  <!-- ===== FOOTER COM SELO +18 E PRIVACIDADE ===== -->
+  <!-- ===== BOTÃO VERDE - FANVUE ===== -->
+  <a href="https://www.fanvue.com/miih_rodrigues" class="btn-fanvue" target="_blank" rel="noopener">
+    <i class="fas fa-star"></i>
+    <span data-translate>ACESSAR MEU FANVUE</span>
+  </a>
+
+  <!-- ===== FOOTER ===== -->
   <div class="footer-note">
-    <a href="#"><i class="fas fa-shield-alt"></i> Privacidade</a>
-    <a href="#"><i class="fas fa-lock"></i> Seguro</a>
+    <a href="#"><i class="fas fa-shield-alt"></i> <span data-translate>Privacidade</span></a>
+    <a href="#"><i class="fas fa-lock"></i> <span data-translate>Seguro</span></a>
   </div>
 
 </div>
+
+<!-- ===== SCRIPT DO GOOGLE TRANSLATE ===== -->
+<script type="text/javascript">
+  function googleTranslateElementInit() {
+    new google.translate.TranslateElement({
+      pageLanguage: 'pt',
+      includedLanguages: 'pt,en,es,fr,de,it,ja,ko,zh-CN,ru,ar,hi,nl,pl,tr,sv,da,fi,no,cs,ro,hu,el,he,th,vi,id,ms,uk,bg,hr,sk,sl,sr,lt,lv,et,fa,bn,ta,te,ur,sw,af,ca,gl,eu',
+      layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
+      autoDisplay: false
+    }, 'google_translate_element');
+  }
+</script>
+<script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit" async defer></script>
+
+<!-- ===== SCRIPT DE AUTO TRADUÇÃO ===== -->
+<script>
+(function() {
+  'use strict';
+
+  const STORAGE_KEY = 'preferred_language';
+  const DEFAULT_LANG = 'pt';
+  const select = document.getElementById('languageSelect');
+
+  // Mapeia códigos do navegador para códigos do Google Translate
+  function normalizeLang(code) {
+    if (!code) return DEFAULT_LANG;
+    code = code.toLowerCase().split('-')[0];
+    const map = {
+      'pt': 'pt', 'en': 'en', 'es': 'es', 'fr': 'fr', 'de': 'de',
+      'it': 'it', 'ja': 'ja', 'ko': 'ko', 'zh': 'zh-CN', 'ru': 'ru',
+      'ar': 'ar', 'hi': 'hi', 'nl': 'nl', 'pl': 'pl', 'tr': 'tr',
+      'sv': 'sv', 'da': 'da', 'fi': 'fi', 'no': 'no', 'cs': 'cs',
+      'ro': 'ro', 'hu': 'hu', 'el': 'el', 'he': 'he', 'th': 'th',
+      'vi': 'vi', 'id': 'id', 'ms': 'ms', 'uk': 'uk', 'bg': 'bg',
+      'hr': 'hr', 'sk': 'sk', 'sl': 'sl', 'sr': 'sr', 'lt': 'lt',
+      'lv': 'lv', 'et': 'et', 'fa': 'fa', 'bn': 'bn', 'ta': 'ta',
+      'te': 'te', 'ur': 'ur', 'sw': 'sw', 'af': 'af', 'ca': 'ca',
+      'gl': 'gl', 'eu': 'eu'
+    };
+    return map[code] || DEFAULT_LANG;
+  }
+
+  // Detecta o idioma preferido
+  function detectLanguage() {
+    const saved = localStorage.getItem(STORAGE_KEY);
+    if (saved) return saved;
+    const browserLang = navigator.language || navigator.userLanguage || DEFAULT_LANG;
+    return normalizeLang(browserLang);
+  }
+
+  // Aplica a tradução via Google Translate
+  function applyTranslation(lang) {
+    if (lang === DEFAULT_LANG) {
+      // Remove a tradução (volta ao original)
+      const iframe = document.querySelector('.goog-te-banner-frame');
+      if (iframe) iframe.style.display = 'none';
+      const gtCombo = document.querySelector('.goog-te-combo');
+      if (gtCombo) {
+        gtCombo.value = '';
+        gtCombo.dispatchEvent(new Event('change'));
+      }
+      // Remove cookies do Google Translate
+      document.cookie = 'googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;';
+      document.cookie = 'googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/; domain=' + location.hostname;
+      location.reload();
+      return;
+    }
+
+    // Define o cookie do Google Translate
+    const cookieValue = '/pt/' + lang;
+    document.cookie = 'googtrans=' + cookieValue + '; path=/';
+    document.cookie = 'googtrans=' + cookieValue + '; path=/; domain=' + location.hostname;
+
+    // Tenta acionar o combo do Google Translate
+    let attempts = 0;
+    const maxAttempts = 40;
+    const tryTranslate = setInterval(function() {
+      const gtCombo = document.querySelector('.goog-te-combo');
+      if (gtCombo) {
+        clearInterval(tryTranslate);
+        gtCombo.value = lang;
+        gtCombo.dispatchEvent(new Event('change'));
+      }
+      attempts++;
+      if (attempts >= maxAttempts) {
+        clearInterval(tryTranslate);
+        // Fallback: recarrega a página (o cookie já foi definido)
+        if (document.cookie.indexOf('googtrans=' + cookieValue) !== -1) {
+          location.reload();
+        }
+      }
+    }, 250);
+  }
+
+  // Inicializa
+  function init() {
+    const lang = detectLanguage();
+    select.value = lang;
+
+    // Se o idioma detectado não é o padrão, aplica
+    if (lang !== DEFAULT_LANG) {
+      // Aguarda o Google Translate carregar
+      const waitGT = setInterval(function() {
+        const gtCombo = document.querySelector('.goog-te-combo');
+        if (gtCombo) {
+          clearInterval(waitGT);
+          applyTranslation(lang);
+        }
+      }, 200);
+
+      // Timeout de segurança
+      setTimeout(function() {
+        clearInterval(waitGT);
+        if (!document.querySelector('.goog-te-combo')) {
+          // Se o Google Translate não carregou, recarrega com cookie
+          applyTranslation(lang);
+        }
+      }, 8000);
+    }
+
+    // Evento de mudança manual
+    select.addEventListener('change', function() {
+      const newLang = this.value;
+      localStorage.setItem(STORAGE_KEY, newLang);
+      applyTranslation(newLang);
+    });
+  }
+
+  // Inicia quando o DOM estiver pronto
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+
+  // Esconde a barra do Google Translate quando aparecer
+  const hideBanner = setInterval(function() {
+    const banner = document.querySelector('.goog-te-banner-frame');
+    if (banner) {
+      banner.style.display = 'none';
+      document.body.style.top = '0';
+    }
+    const iframe = document.querySelector('iframe.goog-te-banner-frame');
+    if (iframe) iframe.style.display = 'none';
+  }, 500);
+})();
+</script>
 
 </body>
 </html>
